@@ -283,3 +283,22 @@ body {
 .btn-service.donateone:hover {
   filter: brightness(1.08);
 }
+
+.feedback-note {
+  margin-top: 20px;
+  margin-bottom: 4px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.feedback-link {
+  color: #38bdf8;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+.feedback-link:hover {
+  color: #7dd3fc;
+  text-decoration: underline;
+}
