@@ -1,5 +1,5 @@
 const copyBtn = document.getElementById("copyBtn");
-const cardNumber = "8600 0000 0000 0000";
+const cardNumber = "6262 5707 8463 3473";
 
 copyBtn.addEventListener("click", () => {
   navigator.clipboard.writeText(cardNumber);

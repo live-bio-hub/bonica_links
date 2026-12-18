@@ -23,10 +23,10 @@ body {
   width: 100%;
   max-width: 420px;
   background: rgba(77, 21, 77, 0.88);
-  border: 1px solid rgba(167, 51, 182, 0.16);
+  border: 1px solid rgba(207, 98, 221, 0.16);
   border-radius: 24px;
   padding: 28px 22px;
-  box-shadow: 0 24px 60px rgba(90, 21, 81, 0.55);
+  box-shadow: 0 24px 60px rgba(116, 30, 104, 0.55);
   backdrop-filter: blur(10px);
 }
 
@@ -167,7 +167,7 @@ body {
 /* Discord kartochkasi */
 .social-card.discord {
   margin-top: -8px;
-  margin-bottom: 18px;
+  margin-bottom: 10px;
   border-color: rgba(129, 140, 248, 0.35);
   background: linear-gradient(135deg, rgba(99, 102, 241, 0.16), rgba(30, 41, 59, 0.9));
 }
@@ -184,6 +184,37 @@ body {
 .discord-badge {
   background: rgba(99, 102, 241, 0.18);
   color: #a5b4fc;
+}
+
+.social-card.discord .social-sub {
+  color: rgba(255, 255, 255, 0.596);
+}
+
+/* YouTube to'liq enli kartochka */
+.social-card.youtube {
+  margin-top: 0;
+  margin-bottom: 18px;
+  background: linear-gradient(135deg, rgba(255, 0, 0, 0.16), rgba(255, 255, 255, 0.06));
+  border: 1px solid rgba(255, 0, 0, 0.35);
+}
+
+.social-card.youtube:hover {
+  border-color: rgba(255, 0, 0, 0.65);
+  background: linear-gradient(135deg, rgba(255, 0, 0, 0.24), rgba(255, 255, 255, 0.09));
+}
+
+.social-card.youtube .social-icon {
+  color: #ff0000;
+}
+
+.youtube-badge {
+  background: rgba(255, 0, 0, 0.18);
+  border: 1px solid rgba(255, 0, 0, 0.45);
+  color: #ff9999;
+}
+
+.social-card.youtube .social-sub {
+  color: rgba(255, 255, 255, 0.685);
 }
 
 .btn-donate {
@@ -232,7 +263,7 @@ body {
 }
 
 .btn-copy {
-  background-color: #2563eb;
+  background-color: #eb2581;
   color: #ffffff;
 }
 
@@ -263,16 +294,16 @@ body {
 }
 
 .btn-service.idonate {
-  background: linear-gradient(135deg, #0ceacc, #0cbcc2);
+  background: linear-gradient(135deg, #c860d6, #a345bb);
 }
 
 .btn-service.donationalerts {
-  background: linear-gradient(135deg, #9bf50b, #53d906);
+  background: linear-gradient(135deg, #c43197, #aa2da4);
 }
 
 /* DonateOne donat tugmasi */
 .btn-service.donateone {
-  background: linear-gradient(135deg, #0ea5e9, #0284c7);
+  background: linear-gradient(135deg, #a80e82, #c002c7);
   color: #ffffff;
 }
 
@@ -297,4 +328,39 @@ body {
 .feedback-link:hover {
   color: #7dd3fc;
   text-decoration: underline;
+}
+
+/* O'rtacha telefonlar uchun: yonma-yon, lekin ixcham */
+@media (max-width: 480px) {
+  .links {
+    gap: 8px;
+  }
+
+  .links .social-card {
+    padding: 10px 10px;
+    gap: 8px;
+  }
+
+  .links .social-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+  }
+
+  .links .social-name {
+    font-size: 13px;
+  }
+
+  .links .social-sub {
+    font-size: 10.5px;
+    line-height: 1.2;
+    white-space: normal;
+  }
+}
+
+/* Juda kichik ekranlar uchun: ustma-ust tushadi */
+@media (max-width: 340px) {
+  .links {
+    grid-template-columns: 1fr;
+  }
 }
